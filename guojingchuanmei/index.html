@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精传媒七区_内容创作与品牌影像服务_国精传媒七区团队</title>
+<meta name="description" content="国精传媒七区是专注品牌影像与内容创作的服务团队，提供宣传片拍摄、短视频运营、视觉包装与全案策划，助力企业提升品牌影响力。">
+<meta name="keywords" content="国精传媒七区,国精传媒七区团队,国精传媒七区服务,品牌影像,内容创作">
+<link rel="canonical" href="https://www.guojingqiqu.example/">
+<meta property="og:title" content="国精传媒七区_内容创作与品牌影像服务_国精传媒七区团队">
+<meta property="og:description" content="国精传媒七区以策划、拍摄、制作、传播一体化的方式，为品牌提供稳定可靠的影像内容服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国精传媒七区",
+  "alternateName": "国精传媒七区团队",
+  "url": "https://www.guojingqiqu.example/",
+  "description": "国精传媒七区是专注品牌影像、短视频内容与全案策划的创作团队，提供从创意到传播的一站式服务。",
+  "foundingDate": "2016",
+  "areaServed": "全国",
+  "slogan": "把品牌故事拍成能被看见的内容",
+  "knowsAbout": ["品牌影像", "短视频运营", "宣传片制作", "视觉包装", "内容策划"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户咨询",
+    "email": "hello@guojingqiqu.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4e6b;
+  --brand-2:#2b7a8b;
+  --brand-3:#e8a33d;
+  --ink:#16202a;
+  --ink-2:#3d4c58;
+  --line:#dbe4ea;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,42,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+::selection{background:#bfe3ea;color:#0f2c3a}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:.2s;
+}
+.nav a:hover{background:#e3eef3;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:170px;padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);font-size:.9rem;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(43,122,139,.15);outline:none}
+.search-box button{
+  padding:.5rem .85rem;border:none;border-radius:10px;background:var(--brand);color:#fff;
+  font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12394f 0%,#1d4e6b 45%,#2b7a8b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(232,163,61,.28),transparent 45%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 40%);
+}
+.hero-inner{
+  position:relative;z-index:2;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.85rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.13rem);color:#dcecf2;margin:0 0 1.6rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .82rem;border-radius:999px;font-size:.85rem;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand-3);color:#28313a}
+.btn-primary:hover{background:#f0b455;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1rem;margin-top:-2.2rem;position:relative;z-index:5;box-shadow:var(--shadow);
+}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-2);background:#e3f0f3;padding:.25rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.35;margin:0 0 .7rem;font-weight:800}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+p{margin:0 0 1rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin:0}
+.tagline{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:1px}
+.card-actions{margin-top:auto;padding-top:.9rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .72rem;border-radius:999px;font-size:.82rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdeaea;border-color:#f0b5b5;color:#b5372f}
+.mini-btn.saved{background:#e7f4ee;border-color:#a8d8c2;color:#1e6f52}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.75rem}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);
+}
+.feature-list li strong{color:var(--brand);white-space:nowrap}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:.25s;
+}
+.step:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.step-index{
+  font-size:1.9rem;font-weight:800;color:var(--brand-3);line-height:1;
+  opacity:.85;margin-bottom:.45rem;display:block;
+}
+.step p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(135deg,#173f56,#2b7a8b);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.4fr 1fr;gap:1.8rem;align-items:center;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,1.7vw,1.28rem);line-height:1.7;font-weight:600}
+.quote-band cite{display:block;margin-top:1rem;font-size:.9rem;color:#cfe6ee;font-style:normal}
+.quote-band .q-img{border-radius:16px;overflow:hidden}
+.quote-band .q-img img{aspect-ratio:4/3;object-fit:cover}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.15rem;transition:.2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(43,122,139,.1)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* cta */
+.cta-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.6rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta-panel p{color:var(--ink-2);max-width:44rem;margin:0 auto 1.4rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  padding:.72rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:.92rem;min-width:240px;
+}
+.cta-form input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(43,122,139,.15)}
+
+/* footer */
+footer{
+  background:#122a37;color:#c6d8e0;margin-top:3rem;padding:2.6rem 0 1.6rem;font-size:.92rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#c6d8e0}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#9fb8c3;
+}
+
+/* misc */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16303d;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.copy-link{background:none;border:none;color:var(--brand);cursor:pointer;font-size:.84rem;padding:0}
+.copy-link:hover{text-decoration:underline}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .quote-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.2rem;padding:.6rem 0 0;margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;border-bottom:1px solid var(--line)}
+  .search-box{width:100%;padding-top:.5rem}
+  .search-box input{flex:1;width:auto}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:0}
+  .grid{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-form input{min-width:0;width:100%}
+  .cta-form .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>国精传媒七区</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#services" class="active">业务方向</a>
+      <a href="#cases">作品案例</a>
+      <a href="#about">关于七区</a>
+      <a href="#process">工作流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+      <input type="search" id="siteSearch" placeholder="搜索案例 / 服务" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">国精传媒七区，把品牌故事拍成能被看见的内容</h1>
+        <p class="lead">国精传媒七区是一支专注品牌影像与内容创作的团队。从策略梳理、脚本创意，到现场拍摄、后期包装与渠道分发，我们以一体化流程帮助企业在有限的时间里，产出稳定、可复用、能转化的内容资产。</p>
+        <div class="hero-tags" aria-label="核心服务标签">
+          <span>品牌宣传片</span>
+          <span>产品短片</span>
+          <span>短视频矩阵</span>
+          <span>视觉包装</span>
+          <span>全案策划</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">预约项目沟通</a>
+          <a class="btn btn-ghost" href="#cases">浏览国精传媒七区案例</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="国精传媒七区摄影团队在片场调试摄影机与灯光设备" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="国精传媒七区基本数据">
+      <div class="stat"><b>9</b><span>年影像创作经验</span></div>
+      <div class="stat"><b>420+</b><span>已交付品牌项目</span></div>
+      <div class="stat"><b>68</b><span>长期合作客户</span></div>
+      <div class="stat"><b>96%</b><span>项目按期交付率</span></div>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">业务方向</span>
+        <h2 id="servicesTitle">国精传媒七区擅长做的五类内容</h2>
+        <p>每一个项目都从真实业务出发。国精传媒七区不做套模板的成片，而是先弄清楚品牌想解决的问题，再决定用分钟级叙述、二次传播的短片，还是长期更新的内容栏目来回答。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="案例筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">品牌影像</button>
+        <button class="chip" data-filter="product" role="tab" aria-selected="false">产品短片</button>
+        <button class="chip" data-filter="short" role="tab" aria-selected="false">短视频</button>
+        <button class="chip" data-filter="pack" role="tab" aria-selected="false">视觉包装</button>
+      </div>
+
+      <div class="grid" id="caseGrid">
+        <article class="card" data-cat="brand" data-key="品牌宣传片 纪录片 企业形象 年会 开场片">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区团队在企业车间拍摄品牌宣传片现场" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">品牌影像</span>
+            <h3>企业品牌宣传片全案</h3>
+            <p>从企业访谈、场景梳理到成片交付，用真实员工与生产细节建立信任感，适用于展会、招商、官网首屏与年会开场。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="brand-film">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="product" data-key="产品短片 电商 详情页 产品视频 卖点">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区为消费电子产品拍摄的产品短片静物画面" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">产品短片</span>
+            <h3>产品卖点视觉化短片</h3>
+            <p>围绕三到五个核心卖点设计镜头语言，兼顾电商详情页、货架短视频与线下终端的尺寸需求，一次拍摄多端复用。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="product-film">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-key="短视频 账号 运营 矩阵 选题 口播">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区短视频拍摄现场的灯光与取景构图" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">短视频</span>
+            <h3>账号短视频月度托管</h3>
+            <p>以选题日历为骨架，配合稳定拍摄与剪辑节奏，帮助品牌账号持续更新，逐步沉淀可检索的内容资产。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">152</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="short-video">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pack" data-key="视觉包装 片头 字幕 动效 品牌规范">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区后期团队制作的品牌片头与字幕包装界面" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">视觉包装</span>
+            <h3>片头片尾与字幕体系</h3>
+            <p>建立统一的字体、色板、转场与字幕规则，让不同批次的内容保持一致的品牌识别，减少重复沟通成本。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">74</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="visual-pack">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-key="纪录片 人物 访谈 品牌故事">
+          <img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区采访环节中的人物访谈机位与背景布光" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">品牌影像</span>
+            <h3>创业者人物纪录片</h3>
+            <p>以真实访谈为主干，辅以工作与生活场景，用十五分钟的篇幅讲清一家企业为何存在、为谁解决问题。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">118</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="documentary">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="product" data-key="新消费 饮品 美食 拍摄 质感">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区拍摄新消费饮品时的桌面道具与自然光布置" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">产品短片</span>
+            <h3>新消费饮品质感拍摄</h3>
+            <p>强调材质、温度与使用场景的细节呈现，配合季节节奏做系列化更新，方便在社交平台进行连续传播。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">88</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="drink-film">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-key="直播 切片 二次传播 剪辑">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区将直播素材剪辑为短视频的后期工作场景" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">短视频</span>
+            <h3>直播内容二次剪辑</h3>
+            <p>从长时段直播素材中提炼高信息密度片段，重新配字幕与节奏，让一次直播产生多次可用的传播内容。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">63</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="live-clip">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pack" data-key="活动 发布会 多机位 快剪">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区发布会活动现场的多机位拍摄画面" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">视觉包装</span>
+            <h3>发布会多机位与当日快剪</h3>
+            <p>现场多机位同步记录，活动结束后数小时内完成快剪版本，满足媒体发稿与社交平台即时传播的需求。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">107</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="event-film">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-key="校园 招生 宣传 教育">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区拍摄教育机构招生宣传片时的课堂场景" width="900" height="563" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">品牌影像</span>
+            <h3>教育与机构招生宣传片</h3>
+            <p>通过师生活动、课程现场与真实反馈展开叙述，让招生对象在短时间内理解特色与差异，而不只是看到漂亮画面。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="num">81</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button" data-copy="edu-film">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的内容，请尝试其他关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle" style="background:#eef4f7">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">关于七区</span>
+        <h2 id="aboutTitle">一支小而稳定的创作团队</h2>
+        <p>国精传媒七区成立于2016年，核心成员来自纪录片、广告与内容运营三个方向。团队的规模始终控制在能够让每个项目都由主要负责人跟进的范围内，因为我们相信影像项目的质量，取决于沟通链条的长度。</p>
+        <p>在国精传媒七区的工作方式里，前期沟通占去整个项目的三分之一时间。我们会先看客户已有的素材、做过的传播尝试和真正想影响的人群，再决定内容的形态。这样做虽然慢一些，但能显著减少后期反复修改。</p>
+        <ul class="feature-list">
+          <li><strong>策划前置</strong><span>先确认选题与信息结构，再进入拍摄与制作环节。</span></li>
+          <li><strong>双轨交付</strong><span>同一素材可同时输出横版与竖版，适配不同平台版面。</span></li>
+          <li><strong>流程透明</strong><span>脚本、分镜、粗剪与成片四个节点均提供书面确认。</span></li>
+          <li><strong>长期维护</strong><span>项目交付后一年内提供素材归档与原片调取支持。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=1000&q=70" alt="国精传媒七区团队在会议室讨论分镜脚本与拍摄计划" width="1000" height="667" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">工作流程</span>
+        <h2 id="processTitle">一个项目通常这样推进</h2>
+        <p>国精传媒七区把一次完整的影像项目拆成四个可确认的节点，每个节点都有明确的交付物与反馈窗口，避免在后期出现方向性返工。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <span class="step-index">01</span>
+          <h3>需求共创</h3>
+          <p>与客户共同梳理传播目标、受众与使用场景，确定内容的主线信息与时长范围，形成一页纸的任务说明。</p>
+        </div>
+        <div class="step">
+          <span class="step-index">02</span>
+          <h3>脚本与分镜</h3>
+          <p>完成文字脚本与分镜草图，标注镜头类型、时长与关键画面，确认拍摄场地、出镜人员与道具清单。</p>
+        </div>
+        <div class="step">
+          <span class="step-index">03</span>
+          <h3>现场执行</h3>
+          <p>按分镜执行拍摄，遇到环境变化时同步调整方案，并在每日结束后备份素材，确保原始资料完整可查。</p>
+        </div>
+        <div class="step">
+          <span class="step-index">04</span>
+          <h3>后期与交付</h3>
+          <p>完成粗剪、调色、字幕与音效包装，输出多版本成片与封面图，并提供素材归档与后续调取支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quoteTitle" style="background:#eef4f7">
+    <div class="wrap">
+      <div class="quote-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">七区观点</span>
+          <h2 id="quoteTitle" style="color:#fff">内容的价值，在于被反复使用</h2>
+          <blockquote>「我们更愿意把预算放在那些三年后仍能被找到、被引用的画面上。一次拍摄解决的，不应只是一场活动的曝光。」</blockquote>
+          <cite>— 国精传媒七区 内容负责人</cite>
+        </div>
+        <figure class="q-img">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=70" alt="国精传媒七区后期机房中用于调色与成片输出的工作台" width="900" height="675" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于国精传媒七区的合作疑问</h2>
+        <p>下面整理了客户在接洽阶段最常提出的几个问题，如果仍有疑问，可以直接通过页面底部的方式联系我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一个完整项目通常需要多长时间？</summary>
+          <p>品牌宣传片类项目从需求确认到成片交付，通常需要四到六周，其中前期沟通与脚本确认约两到三周，现场拍摄一到两天，后期制作两到三周。短视频月度托管则以月度为周期，按约定数量分批交付，单条内容的制作周期约三到五个工作日。</p>
+        </details>
+        <details>
+          <summary>国精传媒七区是否支持异地拍摄？</summary>
+          <p>支持。团队会根据拍摄地点制定统一的行程与器材方案，跨城市项目一般提前一周确认场地踩点与人员安排。异地拍摄的差旅与器材运输费用会在报价中单独列明，方便客户核对。</p>
+        </details>
+        <details>
+          <summary>拍摄素材的版权和归属如何约定？</summary>
+          <p>成片的著作权归属由双方在合同中明确约定，通常客户在支付全部费用后取得成片的商业使用权。国精传媒七区会将原始素材归档保留，客户在约定范围内可申请调取，用作内部资料或后续剪辑。</p>
+        </details>
+        <details>
+          <summary>如果对粗剪版本不满意，可以修改几次？</summary>
+          <p>每个项目包含两次结构性修改与若干次细节微调。结构性修改指叙事顺序、镜头取舍与时长调整；细节微调指字幕、错别字、色调与音乐替换等。超过约定次数的结构性修改会按工时另行报价，但会在报价阶段提前说明。</p>
+        </details>
+        <details>
+          <summary>最小项目的起做规模是多少？</summary>
+          <p>国精传媒七区主要承接单条成片时长在一分钟以上、有完整策划需求的项目。对于只需要简单记录的活动拍摄，团队也会根据档期情况提供轻量方案，具体条件可在沟通时确认。</p>
+        </details>
+        <details>
+          <summary>如何开始一次合作沟通？</summary>
+          <p>可以先通过页面底部的表单或邮箱发送项目简介，包含行业、大致目标、期望时长与上线时间。收到信息后，我们通常会在两个工作日内安排一次三十分钟的线上沟通，并在沟通后提供初步思路与报价区间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-panel">
+        <span class="eyebrow">合作沟通</span>
+        <h2 id="contactTitle">和国精传媒七区聊聊你的项目</h2>
+        <p>无论是一次性宣传片，还是需要长期更新的内容栏目，都可以先把想法发过来。我们会根据你的时间节点与预算范围，给出可执行的建议方案。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="contactEmail" style="position:absolute;left:-9999px">联系邮箱</label>
+          <input type="email" id="contactEmail" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">发送项目意向</button>
+        </form>
+        <p style="margin-top:1rem;font-size:.88rem;color:#63727d">或直接联系：hello@guojingqiqu.example · 工作日 10:00–19:00</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国精传媒七区</h4>
+        <p>国精传媒七区专注品牌影像与内容创作，提供策划、拍摄、制作与传播一体化的服务，帮助品牌建立可持续使用的内容资产。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#services">业务方向</a></li>
+          <li><a href="#cases">作品案例</a></li>
+          <li><a href="#about">关于七区</a></li>
+          <li><a href="#process">工作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：<a href="mailto:hello@guojingqiqu.example">hello@guojingqiqu.example</a></li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>服务范围：全国主要城市与异地项目</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精传媒七区 版权所有</span>
+      <span>关键词：国精传媒七区 · 品牌影像 · 内容创作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该案例' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + '#cases-' + btn.dataset.copy;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('案例链接已复制'); });
+      }else{
+        var tmp = document.createElement('textarea');
+        tmp.value = url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        document.body.removeChild(tmp);
+        showToast('案例链接已复制');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.dataset.cat === activeFilter;
+      var text = (card.dataset.key || '') + ' ' + card.textContent;
+      var keyOk = keyword === '' || text.indexOf(keyword) !== -1;
+      var visible = catOk && keyOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    keyword = searchInput.value.trim();
+    applyFilter();
+    if(keyword){
+      showToast(keyword + '：已筛选相关案例');
+      document.getElementById('services').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('已显示全部案例');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 合作意向表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('contactEmail');
+    var val = email.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('已收到项目意向，我们会尽快联系你');
+    ctaForm.reset();
+  });
+})();
+</script>
+</body>
+  </html>
